@@ -1,1 +1,1 @@
-print('hello world')
+print("ze teqoolam malangi")
