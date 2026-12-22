@@ -21,7 +21,7 @@ from django.contrib import admin
 from django.urls import path, include
 
 urlpatterns = [
-    
+
 
     path('apps/', include('apps.accounts.urls', namespace='accounts')),
     path('', include('apps.home.urls', namespace='home')),
