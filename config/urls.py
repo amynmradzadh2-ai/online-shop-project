@@ -17,7 +17,14 @@ Including another URLconf
 from django.contrib import admin
 from django.urls import path
 
+from django.contrib import admin
+from django.urls import path, include
+
 urlpatterns = [
-    path('admin/', admin.site.urls),
-    path('', include('home.urls', namespace='home')),
+    
+
+    path('apps/', include('apps.accounts.urls', namespace='accounts')),
+    path('', include('apps.home.urls', namespace='home')),
+
+
 ]
