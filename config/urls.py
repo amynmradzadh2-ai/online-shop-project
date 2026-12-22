@@ -24,7 +24,7 @@ urlpatterns = [
 
 
     path('apps/', include('apps.accounts.urls', namespace='accounts')),
-    path('', include('apps.home.urls', namespace='home')),
+    path('', include('home.urls', namespace='home')),
 
 
 ]
